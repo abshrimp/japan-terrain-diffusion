@@ -1,0 +1,27 @@
+# Hourly rate is deliberately unset. Supply the effective yen/hour at launch.
+budget_yen: 10000
+reserve_yen: 1000
+seed: 31
+base_px: 544
+patch: 256
+width: 48
+batch: 2
+accumulate: 4
+base_updates: 30000
+detail_updates: 12000
+trial_updates: 2000
+trials: 2
+checkpoint_every: 250
+validation_samples: 8
+sampling_steps: 24
+island_candidates: 16
+islands: 2
+target_km2: 5000
+land_range: [0.20, 0.40]
+lr: 0.0001
+ema: 0.9995
+# Fixed x bands of the projected mosaic. A crop must fit wholly inside one band.
+bands:
+  train: [[0.0, 0.37], [0.53, 0.67], [0.83, 1.0]]
+  val: [[0.37, 0.53]]
+  test: [[0.67, 0.83]]

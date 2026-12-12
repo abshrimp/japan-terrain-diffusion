@@ -29,3 +29,7 @@ Thumbs.db
 
 # NOTE: outputs/phase1_final/ (generated island GeoTIFFs + renders) IS tracked
 # as the final deliverable. Remove it from git and use Git LFS if the repo gets heavy.
+
+# 30 m experiments: local checkpoints, ledger and generated DEMs
+/runs30/
+/.venv30/
